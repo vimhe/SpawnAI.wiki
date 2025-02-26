@@ -1,13 +1,43 @@
 Welcome to the SpawnAI wiki!
 
+# Early preparation for run project,There are two ways (choose one)
+
+1. download example project and add plugin to project: https://github.com/vimhe/SpawnAI
+
+2. Create a new GameplayTag, 
+   match the spawn point Tag in the scene with the SpawnTag in the table.
+
+![image](https://github.com/user-attachments/assets/bb20f47b-43eb-4507-8082-a5570487a31a)
+![image](https://github.com/user-attachments/assets/58fa861c-7228-496b-8a06-e79d819cd9b3)
+
 # How to  run example project .
 
- 1.  Buy plugins "Advanced Weapon System", and download it  , Add to My Library on Fab
- 2. Open Epic Game Launcher, Find Library, Refresh Fab Library, Find "AdvancedWeaponSystem" Install to Engine
- 3. Open Unreal Project, Open Editor -> Plugins, Find "AdvancedWeaponSystem" and Enable it.
+ 1.  Buy plugins "Spawn System", and download it  , Add to My Library on Fab
+ 2. Open Epic Game Launcher, Find Library, Refresh Fab Library, Find "SpawnAI" Install to Engine
+ 3. Open Unreal Project, Open Editor -> Plugins, Find "SpawnAI" and Enable it.
  4.  Open example map, and run
 
-![image](https://github.com/user-attachments/assets/c7e1b51b-4b90-4fa2-8410-661e86cc167b)
+![image](https://github.com/user-attachments/assets/e567ab48-4950-475f-b04d-f13ed31ae7b3)
+
+5. There are multiple ways to trigger enemy spawning in one scene in the sample project.
+
+For data accuracy, when you test a particular example, you can uncheck the StartActive of the other three.
+
+![image](https://github.com/user-attachments/assets/e6690856-0acc-48e0-b9de-2921a354eb22)
+
+
+# Spawn AI Wave Data detail
+
+![image](https://github.com/user-attachments/assets/2556f50d-8df9-4901-97ed-0c43689fee7d)
+
+EnemyClass: Enemy Types 
+SpawnCount: Initial generation count
+SpawnPointTag: Spawn Tags
+IsNecessary:Is it a necessary target? When the necessary target enemy is killed, no new enemies will be refreshed.
+ReplenishDelay:Supplement delay, when the replenishment conditions change, delay the generation for this period of time
+ReplenishCount:	One-time replenishment quantity
+MinCountInMap:If the number is less than this, then start replenishing
+SpawnCountLimit :The upper limit of the number of generated will end this configuration when the total number of generated is greater than this number
 
 # How to add weapon data.
 
