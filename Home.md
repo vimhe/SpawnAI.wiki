@@ -72,4 +72,4 @@ WeaponDetails: Weapon Common State,Battle State
 * Input : Input Actions
 * Map: Test Map
 
-[Youtube](https://youtu.be/sfPZil5YYCY)
+[Youtube](https://youtu.be/JHP-QARHUlM)
